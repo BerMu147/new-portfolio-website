@@ -1,0 +1,82 @@
+.bg {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    background: linear-gradient(160deg, #c0eefa 0%, #e2f9fe 35%, #cef7f8 65%, #a8e8f5 100%);
+}
+
+.orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(70px);
+    opacity: 0.55;
+    animation: float 12s ease-in-out infinite;
+}
+
+.orb1 {
+    width: 520px;
+    height: 520px;
+    top: -120px;
+    left: -100px;
+    background: radial-gradient(circle, #6dd6ec, #129aca);
+    animation-duration: 14s;
+}
+
+.orb2 {
+    width: 400px;
+    height: 400px;
+    top: 30%;
+    right: -80px;
+    background: radial-gradient(circle, #9aeff2, #33bcde);
+    animation-duration: 10s;
+    animation-delay: -4s;
+}
+
+.orb3 {
+    width: 350px;
+    height: 350px;
+    bottom: 5%;
+    left: 20%;
+    background: radial-gradient(circle, #7fe8c0, #33bcde);
+    animation-duration: 16s;
+    animation-delay: -8s;
+}
+
+.orb4 {
+    width: 280px;
+    height: 280px;
+    top: 55%;
+    left: 60%;
+    background: radial-gradient(circle, #faefef, #9aeff2);
+    animation-duration: 12s;
+    animation-delay: -2s;
+}
+
+.shimmer {
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(45deg,
+            rgba(255, 255, 255, 0.03) 0px,
+            rgba(255, 255, 255, 0.03) 1px,
+            transparent 1px,
+            transparent 40px);
+}
+
+@keyframes float {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    33% {
+        transform: translate(30px, -25px) scale(1.05);
+    }
+
+    66% {
+        transform: translate(-20px, 20px) scale(0.96);
+    }
+
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+}
