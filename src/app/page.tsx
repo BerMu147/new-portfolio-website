@@ -24,7 +24,6 @@ export default function Home() {
         initial="hidden"
         animate="visible"
         custom={0}
-        variants={fadeUp}
       >
         <div className={styles.avatarWrapper}>
           <Image
@@ -50,7 +49,6 @@ export default function Home() {
         initial="hidden"
         animate="visible"
         custom={1}
-        variants={fadeUp}
       >
         <h2 className="section-title">Who am I?</h2>
         <div className={styles.bioContainer}>
@@ -83,7 +81,6 @@ export default function Home() {
         initial="hidden"
         animate="visible"
         custom={2}
-        variants={fadeUp}
       >
         <h2 className="section-title">Skills</h2>
         <div className={styles.skillsGrid}>
