@@ -14,7 +14,7 @@ export const experiences: Experience[] = [
         company: "Competent Office Solutions",
         position: "IT Consultant & Technical Support",
         startDate: "May 1, 2024",
-        endDate: "Nov. 8, 2024",
+        endDate: "Present",
         description:
             "Started off as a part-time job for the German company with primary goal to take care of the customer support. The company offered Warehouse services to their clients which had online shop platforms. In the beginning, the responsibilities were focused on smooth operation and shipment of the orders that involved hundreds of thousands of articles. Collaborated and communicated closely with clients, warehouse staff, management staff and third party personae. Used JTL software to make things done. After two months, started as a full-time job and additional work has been done. Started working on advanced IT support which is database migration, services configuration as well as IT Consultancy where Ticketing System was implemented (for all sides), automated PowerBI reports and worked on different dashboards that are used for analytics and overview.",
     },
